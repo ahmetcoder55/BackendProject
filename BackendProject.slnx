@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BackendProject.API/BackendProject.API.csproj" />
+  <Project Path="BackendProject.Business/BackendProject.Business.csproj" />
+  <Project Path="BackendProject.DataAccess/BackendProject.DataAccess.csproj" />
+  <Project Path="BackendProject.Entities/BackendProject.Entities.csproj" />
+</Solution>

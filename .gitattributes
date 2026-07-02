@@ -1,0 +1,16 @@
+# 1. Satır Sonu Karakteri Ayarları (Line Endings)
+* text=auto
+# C# kaynak kodları, ayar ve proje dosyaları için LF (Linux) veya CRLF (Windows) uyumluluğunu zorunlu kıl
+*.cs text eol=crlf
+*.csproj text eol=crlf
+*.sln text eol=crlf
+*.json text eol=crlf
+*.md text eol=lf
+# 2. Derleme ve Binary Dosyalar (Git bunları metin gibi okumasın)
+*.dll binary
+*.exe binary
+*.pdb binary
+*.so binary
+*.bin binary
+# 3. GitHub Dil İstatistikleri Özelleştirmesi (İsteğe Bağlı)
+# Eğer projenin içinde otomatik üretilen veya harici dosyalar GitHub'da dil oranını bozuyorsa buraya ekleyebilirsin
